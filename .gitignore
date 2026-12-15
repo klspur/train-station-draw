@@ -1,0 +1,20 @@
+# 相依套件與建置產物
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# 環境變數（金鑰），只保留範例檔
+.env
+.env.*
+!.env.example
+
+# 紀錄與系統檔
+*.log
+*.local
+.DS_Store
+
+# 編輯器
+.idea/
+.vscode/*
+!.vscode/extensions.json
