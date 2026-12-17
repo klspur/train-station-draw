@@ -1,1 +1,1 @@
-由更新腳本產生的車站靜態 JSON，請勿手動編輯。階段二加入。
+`stations.json` 由 `npm run update-stations` 產生，請勿手動編輯。

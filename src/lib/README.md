@@ -1,1 +1,1 @@
-抽籤與篩選邏輯，純 TypeScript，不依賴 React。階段二加入。
+篩選與抽籤邏輯，純 TypeScript，不依賴 React。
